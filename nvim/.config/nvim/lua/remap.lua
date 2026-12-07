@@ -31,4 +31,4 @@ end
 
 vim.keymap.set("n", "<Leader>r", enable_mouse_resize, { silent = true, noremap = true })
 
-vim.keymap.set("x", "<leader>\\", ":'<,'>EasyAlign */\\\\$/<CR>")
+vim.keymap.set("n", "<leader>L", "<cmd>Lazy<CR>")
