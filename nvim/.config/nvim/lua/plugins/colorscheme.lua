@@ -1,14 +1,13 @@
 return {
-  "thesimonho/kanagawa-paper",
-  branch = "neovim",
+  "rebelot/kanagawa.nvim",
   lazy = false,
   priority = 1000,
 
   config = function()
-    require("kanagawa-paper").setup({
+    require("kanagawa").setup({
       transparent = false,
     })
 
-    vim.cmd.colorscheme("kanagawa-paper-ink")
+    vim.cmd.colorscheme("kanagawa-dragon")
   end,
 }
