@@ -44,7 +44,7 @@ hl.config({
         inactive_opacity = 1.0,
 
         shadow = {
-          enabled = true,
+          enabled = false,
           range = 8,
           render_power = 2,
 
