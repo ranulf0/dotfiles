@@ -1,36 +1,37 @@
 return {
   {
     "github/copilot.vim",
-    config = function()
-      vim.g.copilot_enabled = 1
-    end,
   },
+
   {
     "CopilotC-Nvim/CopilotChat.nvim",
     dependencies = {
       "github/copilot.vim",
       "nvim-lua/plenary.nvim",
-      "nvim-telescope/telescope.nvim",
     },
+
     opts = {
       window = {
         layout = "float",
         border = "rounded",
         title_pos = "center",
       },
+
       headers = {
-        user = '<',
-        assistant = '>',
+        user = "<",
+        assistant = ">",
       },
+
       auto_close = true,
-      auto_insert = true,
+      auto_insert_mode = true,
     },
+
     keys = {
-      { "<leader>cc", "<cmd>CopilotChat<cr>", mode = { "n", "v" }},
-      { "<leader>ce", "<cmd>CopilotChatExplain<cr>", mode = { "n", "v" }},
-      { "<leader>cf", "<cmd>CopilotChatFix<cr>", mode = { "n", "v" }},
-      { "<leader>ct", "<cmd>CopilotChatTests<cr>", mode = { "n", "v" }},
-      { "<leader>co", "<cmd>CopilotChatOptimize<cr>", mode = { "n", "v" }},
+      { "<leader>cc", "<cmd>CopilotChat<CR>", mode = { "n", "v" } },
+      { "<leader>ce", "<cmd>CopilotChatExplain<CR>", mode = { "n", "v" } },
+      { "<leader>cf", "<cmd>CopilotChatFix<CR>", mode = { "n", "v" } },
+      { "<leader>ct", "<cmd>CopilotChatTests<CR>", mode = { "n", "v" } },
+      { "<leader>co", "<cmd>CopilotChatOptimize<CR>", mode = { "n", "v" } },
     },
   },
 }

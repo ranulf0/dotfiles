@@ -10,7 +10,6 @@ return {
     init = function()
       vim.g.mkdp_filetypes = { "markdown" }
     end,
-    ft = { "markdown" },
     keys = {
       { "<leader>m", "<cmd>MarkdownPreviewToggle<cr>" },
     },
@@ -22,5 +21,6 @@ return {
       "nvim-mini/mini.nvim",
     },
     opts = {},
+    ft = { "markdown" },
   },
 }

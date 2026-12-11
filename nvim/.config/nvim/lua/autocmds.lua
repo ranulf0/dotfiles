@@ -7,7 +7,7 @@ local lang_opt = {
   ruby = { small_indent = true, },
 }
 
-autocmd("BufwritePre", {
+autocmd("BufWritePre", {
   group = user_group,
   pattern = "*",
   command = "%s/\\s\\+$//e"
