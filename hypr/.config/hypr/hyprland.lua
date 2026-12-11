@@ -1,5 +1,6 @@
 require("conf.autostart")
 require("conf.monitors")
 require("conf.core")
+require("conf.colors")
 require("conf.rules")
 require("conf.binds")

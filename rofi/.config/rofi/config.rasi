@@ -1,11 +1,6 @@
+@import "themes/kanagawa-dragon.rasi"
+
 * {
-    background:     #0b070b;
-    foreground:     #cdd6f4;
-    border-color:   #f9e2af;
-
-    selected-bg:    #2a2a2a;
-    selected-fg:    #ffffff;
-
     background-color: transparent;
     text-color: @foreground;
 
@@ -19,9 +14,9 @@ window {
 
     background-color: @background;
 
-    border: 2px;
+    border: 1px;
     border-color: @border-color;
-    border-radius: 12px;
+    border-radius: 11px;
 
     padding: 6px;
 }
@@ -42,7 +37,7 @@ inputbar {
 }
 
 prompt {
-    text-color: #89b4fa;
+    text-color: @prompt-color;
     background-color: transparent;
 }
 
@@ -51,7 +46,7 @@ entry {
     background-color: transparent;
 
     placeholder: "Search...";
-    placeholder-color: #6c7086;
+    placeholder-color: @muted;
 
     cursor: text;
 }
@@ -71,7 +66,7 @@ listview {
     scrollbar: false;
 
     border: 1px 0px 0px 0px;
-    border-color: #6c7086;
+    border-color: @separator;
 
     padding: 8px 4px 4px 4px;
 }
@@ -122,6 +117,6 @@ element-text {
 
 scrollbar {
     width: 2px;
-    background-color: #313244;
-    handle-color: #6c7086;
+    background-color: @surface;
+    handle-color: @separator;
 }

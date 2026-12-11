@@ -1,0 +1,8 @@
+@define-color wb_foreground #c5c9c5;
+@define-color wb_background rgba(24, 22, 22, 0.15);
+@define-color wb_muted #a6a69c;
+@define-color wb_cpu_warning #c4b28a;
+@define-color wb_cpu_critical #c4746e;
+@define-color wb_battery_warning #c4b28a;
+@define-color wb_battery_critical #c4746e;
+@define-color wb_charging #8ba4b0;

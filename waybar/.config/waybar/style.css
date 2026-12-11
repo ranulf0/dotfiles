@@ -1,3 +1,5 @@
+@import "themes/kanagawa-dragon/colors.css";
+
 * {
   font-family: monospace;
   font-size: 11pt;
@@ -6,13 +8,13 @@
 
 window#waybar {
   background: transparent;
-  color: #ffffff;
+  color: @wb_foreground;
 }
 
 .modules-left,
 .modules-center,
 .modules-right {
-  background: rgba(0, 0, 0, 0.15);
+  background: @wb_background;
   border-radius: 14px;
 
   margin-top: 4px;
@@ -31,21 +33,21 @@ window#waybar {
 
 #workspaces button {
   padding: 0 8px;
-  color: #777777;
+  color: @wb_muted;
   background: transparent;
   border: none;
   box-shadow: none;
 }
 
 #workspaces button.active {
-  color: #ffffff;
+  color: @wb_foreground;
   background: transparent;
   border: none;
   box-shadow: none;
 }
 
 #workspaces button:hover {
-  color: #ffffff;
+  color: @wb_foreground;
 }
 
 #cpu,
@@ -61,33 +63,33 @@ window#waybar {
 
 #cpu.warning,
 #memory.warning {
-  color: #f9e2af;
+  color: @wb_cpu_warning;
 }
 
 #cpu.critical,
 #memory.critical {
-  color: #f38ba8;
+  color: @wb_cpu_critical;
 }
 
 #battery {
-  color: #ffffff;
+  color: @wb_foreground;
 }
 
 #battery.warning {
-  color: #f1c40f;
+  color: @wb_battery_warning;
 }
 
 #battery.critical {
-  color: #e74c3c;
+  color: @wb_battery_critical;
 }
 
 #battery.charging,
 #battery.plugged {
-  color: #89b4fa;
+  color: @wb_charging;
 }
 
 #battery.full {
-  color: #777777;
+  color: @wb_muted;
 }
 
 #tray {
@@ -99,7 +101,7 @@ window#waybar {
 }
 
 #mpris.paused {
-  color: #777777;
+  color: @wb_muted;
 }
 
 #cpu {
@@ -107,5 +109,5 @@ window#waybar {
 }
 
 #pulseaudio.muted {
-  color: #777777;
+  color: @wb_muted;
 }

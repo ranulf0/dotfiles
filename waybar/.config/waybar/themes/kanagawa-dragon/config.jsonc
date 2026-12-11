@@ -1,0 +1,13 @@
+{
+  "clock": {
+    "calendar": {
+      "format": {
+        "days": "<span color='#a6a69c'>{}</span>",
+        "today": "<span color='#ffffff'><b>{}</b></span>"
+      }
+    }
+  },
+  "mpris": {
+    "format": "<span size='120%' rise='-3000' color='#c5c9c5'>{player_icon}</span> <span color='#a6a69c'>{artist}</span> - {title}"
+  }
+}
