@@ -1,5 +1,7 @@
 @define-color wb_foreground #c5c9c5;
 @define-color wb_background rgba(24, 22, 22, 0.15);
+@define-color wb_tooltip_background #181616;
+@define-color wb_tooltip_border rgba(197, 201, 197, 0.53);
 @define-color wb_muted #a6a69c;
 @define-color wb_cpu_warning #c4b28a;
 @define-color wb_cpu_critical #c4746e;

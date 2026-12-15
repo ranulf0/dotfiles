@@ -11,6 +11,18 @@ window#waybar {
   color: @wb_foreground;
 }
 
+tooltip {
+  background: @wb_tooltip_background;
+  color: @wb_foreground;
+  border: 1px solid @wb_tooltip_border;
+  border-radius: 11px;
+  padding: 6px 8px;
+}
+
+tooltip label {
+  color: @wb_foreground;
+}
+
 .modules-left,
 .modules-center,
 .modules-right {
